@@ -114,7 +114,7 @@ export default function Home() {
       <form className="form" onSubmit={sendWord}>
         <input
           type="text"
-          placeholder="Escribe una palabra y presiona Enter…"
+          placeholder="Escribe una palabra y presiona Enter.…"
           value={word}
           onChange={(e) => setWord(e.target.value)}
           maxLength={32}
